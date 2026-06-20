@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Craving something delicious? Order from the best local restaurants near you with lightning-fast delivery and premium quality.">
+    <title>BiteDash | Premium Food Delivery & Local Restaurant Explorer</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- External Stylesheet Link -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header & Navigation -->
+    <header class="main-header" id="main-header">
+        <div class="header-container">
+            <a href="#" class="logo-container">
+                <div class="logo-icon">
+                    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12 2L2 7L12 12L22 7L12 2Z" fill="currentColor"/>
+                        <path d="M2 17L12 22L22 17" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M2 12L12 17L22 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </div>
+                <span class="logo-text">Bite<span class="highlight">Dash</span></span>
+            </a>
+            
+            <nav class="navbar" id="navbar">
+                <ul class="nav-menu">
+                    <li class="nav-item"><a href="#hero" class="nav-link active" id="nav-home">Home</a></li>
+                    <li class="nav-item"><a href="#features" class="nav-link" id="nav-features">Features</a></li>
+                    <li class="nav-item"><a href="#restaurants" class="nav-link" id="nav-restaurants">Restaurants</a></li>
+                    <li class="nav-item"><a href="#top-dishes" class="nav-link" id="nav-dishes">Top Dishes</a></li>
+                    <li class="nav-item"><a href="#contact" class="nav-link" id="nav-contact">Get in Touch</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <button class="cart-btn" id="cart-button" aria-label="Shopping Cart">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="9" cy="21" r="1"></circle>
+                        <circle cx="20" cy="21" r="1"></circle>
+                        <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                    </svg>
+                    <span class="cart-badge" id="cart-count">0</span>
+                </button>
+                <button class="menu-toggle" id="menu-toggle-btn" aria-label="Toggle Menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-section" id="hero">
+            <div class="hero-bg-glow"></div>
+            <div class="hero-container">
+                <div class="hero-content">
+                    <div class="hero-tag">
+                        <span class="pulse-dot"></span>
+                        Super Fast Delivery in Your City
+                    </div>
+                    <h1 class="hero-title">
+                        Gourmet Meals <br>Delivered To <span class="gradient-text">Your Doorstep</span>
+                    </h1>
+                    <p class="hero-subtitle">
+                        Discover culinary treasures from the highest-rated local restaurants. Crafted by top chefs, delivered hot and fresh in under 30 minutes.
+                    </p>
+                    <div class="hero-actions-container">
+                        <a href="#restaurants" class="btn btn-primary btn-glow" id="hero-cta-btn">
+                            <span>Order the Food</span>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                                <polyline points="12 5 19 12 12 19"></polyline>
+                            </svg>
+                        </a>
+                        <a href="#top-dishes" class="btn btn-secondary" id="hero-sec-btn">Explore Menu</a>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <span class="stat-number">50+</span>
+                            <span class="stat-number-label">Restaurants</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">10k+</span>
+                            <span class="stat-number-label">Happy Users</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">4.9★</span>
+                            <span class="stat-number-label">App Rating</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-media">
+                    <div class="hero-image-wrapper">
+                        <!-- Hero main food image -->
+                        <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=80" alt="Exquisite Gourmet Plate" class="hero-main-img" id="hero-main-image">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <hr class="section-divider">
+
+        <!-- Features Section -->
+        <section class="section features-section" id="features">
+            <div class="section-container">
+                <div class="section-header-centered">
+                    <span class="section-tagline">Why Choose Us</span>
+                    <h2 class="section-title">Our Premium Features</h2>
+                </div>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">🛒</div>
+                        <h3 class="feature-card-title">Easy Ordering</h3>
+                        <p class="feature-card-desc">Order your favorite meals in just a few simple clicks on any device.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🚀</div>
+                        <h3 class="feature-card-title">Hot & Fast Delivery</h3>
+                        <p class="feature-card-desc">Super-fast delivery straight to your doorstep in under 30 minutes.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🍳</div>
+                        <h3 class="feature-card-title">Premium Quality</h3>
+                        <p class="feature-card-desc">Partnered with the highest-rated local restaurants and gourmet chefs.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <hr class="section-divider">
+
+        <!-- Top Restaurants Section -->
+        <section class="section restaurants-section" id="restaurants">
+            <div class="section-container">
+                <div class="section-header">
+                    <div>
+                        <span class="section-tagline">Local Favorites</span>
+                        <h2 class="section-title">Top Rated Restaurants</h2>
+                    </div>
+                    <a href="#restaurants" class="view-all-link">
+                        View All 
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                    </a>
+                </div>
+                
+                <div class="restaurants-grid">
+                    <!-- Restaurant Card 1 -->
+                    <article class="restaurant-card">
+                        <div class="restaurant-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=500&q=80" alt="La Piazza Bella" class="restaurant-img">
+                            <span class="restaurant-badge premium">Premium</span>
+                            <span class="delivery-time-badge">25 min</span>
+                        </div>
+                        <div class="restaurant-info">
+                            <div class="restaurant-meta">
+                                <span class="cuisine-tag">Italian</span>
+                                <div class="rating-badge">
+                                    <span class="star">★</span>
+                                    <span class="rating-value">4.8</span>
+                                </div>
+                            </div>
+                            <h3 class="restaurant-title">La Piazza Bella</h3>
+                            <p class="restaurant-desc">Authentic wood-fired pizzas, handcrafted pastas, and artisanal gelato.</p>
+                            <div class="restaurant-footer">
+                                <span class="price-range">$$$</span>
+                                <span class="dot-separator">•</span>
+                                <span class="min-order">Min. order $15</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Restaurant Card 2 -->
+                    <article class="restaurant-card">
+                        <div class="restaurant-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=500&q=80" alt="Sakura Fusion" class="restaurant-img">
+                            <span class="restaurant-badge trending">Trending</span>
+                            <span class="delivery-time-badge">30 min</span>
+                        </div>
+                        <div class="restaurant-info">
+                            <div class="restaurant-meta">
+                                <span class="cuisine-tag">Japanese</span>
+                                <div class="rating-badge">
+                                    <span class="star">★</span>
+                                    <span class="rating-value">4.9</span>
+                                </div>
+                            </div>
+                            <h3 class="restaurant-title">Sakura Sushi & Fusion</h3>
+                            <p class="restaurant-desc">Fresh sashimi, masterfully rolled maki, and authentic ramen bowls.</p>
+                            <div class="restaurant-footer">
+                                <span class="price-range">$$$$</span>
+                                <span class="dot-separator">•</span>
+                                <span class="min-order">Min. order $20</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Restaurant Card 3 -->
+                    <article class="restaurant-card">
+                        <div class="restaurant-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=500&q=80" alt="The Green Leaf" class="restaurant-img">
+                            <span class="delivery-time-badge">20 min</span>
+                        </div>
+                        <div class="restaurant-info">
+                            <div class="restaurant-meta">
+                                <span class="cuisine-tag">Healthy</span>
+                                <div class="rating-badge">
+                                    <span class="star">★</span>
+                                    <span class="rating-value">4.7</span>
+                                </div>
+                            </div>
+                            <h3 class="restaurant-title">The Green Leaf Bistro</h3>
+                            <p class="restaurant-desc">Organic salads, grain bowls, and sugar-free refreshing smoothies.</p>
+                            <div class="restaurant-footer">
+                                <span class="price-range">$$</span>
+                                <span class="dot-separator">•</span>
+                                <span class="min-order">Min. order $10</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Restaurant Card 4 -->
+                    <article class="restaurant-card">
+                        <div class="restaurant-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=500&q=80" alt="El Fuego Grill" class="restaurant-img">
+                            <span class="restaurant-badge discount">20% OFF</span>
+                            <span class="delivery-time-badge">35 min</span>
+                        </div>
+                        <div class="restaurant-info">
+                            <div class="restaurant-meta">
+                                <span class="cuisine-tag">Mexican</span>
+                                <div class="rating-badge">
+                                    <span class="star">★</span>
+                                    <span class="rating-value">4.6</span>
+                                </div>
+                            </div>
+                            <h3 class="restaurant-title">El Fuego Grill & Bar</h3>
+                            <p class="restaurant-desc">Spicy burritos, sizzling fajitas, and fresh house-made guacamole.</p>
+                            <div class="restaurant-footer">
+                                <span class="price-range">$$</span>
+                                <span class="dot-separator">•</span>
+                                <span class="min-order">Min. order $12</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <hr class="section-divider">
+
+        <!-- Top Dishes Section (Food Items) -->
+        <section class="section dishes-section" id="top-dishes">
+            <div class="section-bg-blend"></div>
+            <div class="section-container">
+                <div class="section-header">
+                    <div>
+                        <span class="section-tagline">Trending Dishes</span>
+                        <h2 class="section-title">Popular Foods Right Now</h2>
+                    </div>
+                </div>
+
+                <div class="dishes-grid">
+                    <!-- Food Card 1 -->
+                    <div class="dish-card">
+                        <div class="dish-img-container">
+                            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=500&q=80" alt="Classic Cheeseburger" class="dish-img">
+                            <button class="add-to-cart-btn" aria-label="Add Supreme Beef Burger to cart">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                                    <line x1="12" y1="5" x2="12" y2="19"></line>
+                                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                                </svg>
+                            </button>
+                        </div>
+                        <div class="dish-info">
+                            <div class="dish-header">
+                                <h3 class="dish-title">Supreme Beef Burger</h3>
+                                <span class="dish-price">$12.99</span>
+                            </div>
+                            <p class="dish-desc">Angus beef patty, cheddar cheese, caramelized onions, house sauce on brioche.</p>
+                            <div class="dish-footer">
+                                <span class="dish-rating">⭐ 4.9 (120+)</span>
+                                <span class="dish-tag">Best Seller</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Food Card 2 -->
+                    <div class="dish-card">
+                        <div class="dish-img-container">
+                            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=500&q=80" alt="Margherita Pizza" class="dish-img">
+                            <button class="add-to-cart-btn" aria-label="Add Truffle Margherita Pizza to cart">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                                    <line x1="12" y1="5" x2="12" y2="19"></line>
+                                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                                </svg>
+                            </button>
+                        </div>
+                        <div class="dish-info">
+                            <div class="dish-header">
+                                <h3 class="dish-title">Truffle Margherita Pizza</h3>
+                                <span class="dish-price">$16.50</span>
+                            </div>
+                            <p class="dish-desc">San Marzano tomatoes, fresh buffalo mozzarella, basil, drizzle of white truffle oil.</p>
+                            <div class="dish-footer">
+                                <span class="dish-rating">⭐ 4.8 (85+)</span>
+                                <span class="dish-tag">Vegetarian</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Food Card 3 -->
+                    <div class="dish-card">
+                        <div class="dish-img-container">
+                            <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=500&q=80" alt="Salmon Poke Bowl" class="dish-img">
+                            <button class="add-to-cart-btn" aria-label="Add Signature Poke Bowl to cart">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                                    <line x1="12" y1="5" x2="12" y2="19"></line>
+                                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                                </svg>
+                            </button>
+                        </div>
+                        <div class="dish-info">
+                            <div class="dish-header">
+                                <h3 class="dish-title">Signature Poke Bowl</h3>
+                                <span class="dish-price">$14.25</span>
+                            </div>
+                            <p class="dish-desc">Fresh sashimi salmon, avocado, edamame, cucumber, sriracha aioli over jasmine rice.</p>
+                            <div class="dish-footer">
+                                <span class="dish-rating">⭐ 4.9 (210+)</span>
+                                <span class="dish-tag">Healthy Choice</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Food Card 4 -->
+                    <div class="dish-card">
+                        <div class="dish-img-container">
+                            <img src="https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?auto=format&fit=crop&w=500&q=80" alt="Crispy Chicken Ramen" class="dish-img">
+                            <button class="add-to-cart-btn" aria-label="Add Panko Chicken Ramen to cart">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                                    <line x1="12" y1="5" x2="12" y2="19"></line>
+                                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                                </svg>
+                            </button>
+                        </div>
+                        <div class="dish-info">
+                            <div class="dish-header">
+                                <h3 class="dish-title">Panko Chicken Ramen</h3>
+                                <span class="dish-price">$15.00</span>
+                            </div>
+                            <p class="dish-desc">Rich tonkotsu broth, crispy panko-crusted chicken, soft-boiled egg, scallions.</p>
+                            <div class="dish-footer">
+                                <span class="dish-rating">⭐ 4.7 (95+)</span>
+                                <span class="dish-tag">Warm & Hearty</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <hr class="section-divider">
+
+        <!-- Get in Touch Form Section -->
+        <section class="section contact-section" id="contact">
+            <div class="contact-container">
+                <div class="contact-info-block">
+                    <span class="section-tagline">Have Questions?</span>
+                    <h2 class="contact-title">Get In Touch With Our Team</h2>
+                    <p class="contact-desc">
+                        Need help tracking your order? Interested in partnering with us? Fill out the form and our 24/7 client care team will get right back to you.
+                    </p>
+                    <div class="info-list">
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                            </div>
+                            <span><a href="tel:+18002483327">+1 (800) BITEDASH</a></span>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                            </div>
+                            <span><a href="mailto:support@bitedash.com">support@bitedash.com</a></span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form-block">
+                    <form class="contact-form" id="contact-form">
+                        <h3 class="form-title">Send a Message</h3>
+                        
+                        <div class="form-group">
+                            <input type="text" id="form-name" required placeholder=" " autocomplete="name">
+                            <label for="form-name">Full Name</label>
+                            <span class="focus-border"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <input type="email" id="form-email" required placeholder=" " autocomplete="email">
+                            <label for="form-email">Email Address</label>
+                            <span class="focus-border"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <textarea id="form-message" required placeholder=" " rows="4"></textarea>
+                            <label for="form-message">Your Message</label>
+                            <span class="focus-border"></span>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-block" id="form-submit-btn">
+                            <span>Send Message</span>
+                        </button>
+                        
+                        <div class="form-status" id="form-status"></div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <hr class="section-divider">
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <a href="#" class="logo-container">
+                    <div class="logo-icon">
+                        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 2L2 7L12 12L22 7L12 2Z" fill="currentColor"/>
+                            <path d="M2 17L12 22L22 17" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M2 12L12 17L22 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <span class="logo-text">Bite<span class="highlight">Dash</span></span>
+                </a>
+                <p class="footer-tagline">
+                    Experience gourmet dining from the comfort of your home. Lightning-fast deliveries, custom orders, premium customer service.
+                </p>
+                <div class="social-links">
+                    <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Facebook">
+                        <img src="https://cdn-icons-png.flaticon.com/128/145/145802.png" alt="Facebook" width="35" height="35">
+                    </a>
+                    <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Twitter">
+                        <img src="https://cdn-icons-png.flaticon.com/128/145/145812.png" alt="Twitter" width="35" height="35">
+                    </a>
+                    <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Instagram">
+                        <img src="https://cdn-icons-png.flaticon.com/128/15713/15713420.png" alt="Instagram" width="35" height="35">
+                    </a>
+                    <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="LinkedIn">
+                        <img src="https://cdn-icons-png.flaticon.com/128/145/145807.png" alt="LinkedIn" width="35" height="35">
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer-links-col">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Partner with Us</a></li>
+                    <li><a href="#">Blog</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links-col">
+                <h4>Legal</h4>
+                <ul>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Refund Policy</a></li>
+                    <li><a href="#">Cookie Preferences</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links-col">
+                <h4>Install App</h4>
+                <p>Available on iOS and Android devices</p>
+                <div class="app-buttons">
+                    <a href="#" class="app-download-btn">
+                        <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M18.71 19.5C17.88 20.74 17 21.95 15.66 22C14.32 22.05 13.89 21.24 12.37 21.24C10.84 21.24 10.37 21.97 9.1 22C7.81 22.05 6.8 20.72 5.96 19.5C4.25 17 2.94 12.45 4.7 9.39C5.57 7.87 7.13 6.91 8.82 6.88C10.1 6.86 11.32 7.75 12.11 7.75C12.89 7.75 14.37 6.68 15.92 6.84C16.57 6.87 18.39 7.1 19.56 8.82C19.47 8.88 17.39 10.1 17.41 12.63C17.44 15.65 20.06 16.66 20.1 16.67C20.08 16.74 19.67 18.11 18.71 19.5M15.97 4.17C16.63 3.37 17.07 2.28 16.95 1C16 1.04 14.9 1.6 14.24 2.38C13.68 3.04 13.19 4.14 13.34 5.4C14.39 5.48 15.4 4.93 15.97 4.17Z"/>
+                        </svg>
+                        <div class="app-btn-text">
+                            <span>Download on the</span>
+                            <strong>App Store</strong>
+                        </div>
+                    </a>
+                    <a href="#" class="app-download-btn">
+                        <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M5.25 3.5c-.22 0-.44.06-.63.19L14.75 12 4.62 20.31c.19.13.41.19.63.19.34 0 .68-.13.94-.38l12.5-10.31c.38-.31.62-.78.62-1.31s-.24-1-.62-1.31L6.19 3.88c-.26-.25-.6-.38-.94-.38z"/>
+                        </svg>
+                        <div class="app-btn-text">
+                            <span>Get it on</span>
+                            <strong>Google Play</strong>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2026 BiteDash Inc. All rights reserved. Built with passion for foodies.</p>
+        </div>
+    </footer>
+
+    <!-- Interactive JavaScript (3D Parallax Tilt Only) -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const heroMedia = document.querySelector('.hero-media');
+            const heroImg = document.getElementById('hero-main-image');
+
+            if (heroMedia && heroImg) {
+                heroMedia.addEventListener('mousemove', (e) => {
+                    const rect = heroMedia.getBoundingClientRect();
+                    const x = e.clientX - rect.left;
+                    const y = e.clientY - rect.top;
+                    
+                    const width = rect.width;
+                    const height = rect.height;
+                    
+                    // Calculate tilt values
+                    const tiltX = (y / height - 0.5) * -24; 
+                    const tiltY = (x / width - 0.5) * 24;   
+                    
+                    // Apply smooth translation and tilt
+                    heroImg.style.transform = `perspective(1000px) rotateX(${tiltX}deg) rotateY(${tiltY}deg) scale3d(1.05, 1.05, 1.05)`;
+                    heroImg.style.boxShadow = `${-tiltY * 0.6}px ${tiltX * 0.6}px 35px rgba(0, 0, 0, 0.45)`;
+                });
+
+                heroMedia.addEventListener('mouseleave', () => {
+                    // Smooth transition reset
+                    heroImg.style.transition = 'transform 0.5s ease-out, box-shadow 0.5s ease-out';
+                    heroImg.style.transform = 'perspective(1000px) rotateX(0deg) rotateY(0deg) scale3d(1, 1, 1)';
+                    heroImg.style.boxShadow = '';
+                    
+                    // Remove reset transition after completion
+                    setTimeout(() => {
+                        heroImg.style.transition = '';
+                    }, 500);
+                });
+
+                heroMedia.addEventListener('mouseenter', () => {
+                    heroImg.style.transition = 'transform 0.1s ease-out, box-shadow 0.1s ease-out';
+                });
+            }
+        });
+    </script>
+</body>
+</html>
